@@ -2,6 +2,8 @@
 
 Turn your Android phone into a speaker for your Windows PC over Wi-Fi.
 
+[Pocket Speaker website](https://rakuwon72.github.io/PocketSpeaker/) · [Download the apps](https://github.com/rakuwon72/PocketSpeaker/releases/latest)
+
 ## Why I built it
 
 My laptop speakers had blown, and the dialogue was so distorted that it was hard to follow. I wanted to watch a movie with my family, and I didn’t have a Bluetooth speaker. My phone’s speaker worked fine, so I wondered if I could use the laptop as the screen and the phone as the speaker.
@@ -14,7 +16,7 @@ That’s how Pocket Speaker started. I wanted to be able to choose how quickly t
 
 You’ll need **Windows 10 version 1703 or later**, **Android 8 or later**, and a Wi-Fi network both devices can join.
 
-1. If you have the release ZIP, extract it to get **PocketSpeaker.exe** and **PocketSpeaker.apk**. You can also [build both apps from source](#build-from-source).
+1. Download **PocketSpeaker.exe** and **PocketSpeaker.apk** from the [latest release](https://github.com/rakuwon72/PocketSpeaker/releases/latest). You can also [build both apps from source](#build-from-source).
 2. On Windows, open **PocketSpeaker.exe** and click **Start sender**. The window shows your pairing code and PC address.
 3. Install **PocketSpeaker.apk** on your phone. Open it, enter the pairing code, and tap **Connect**. If your PC doesn’t show up, enter the IPv4 address from the Windows window.
 4. Play something on your PC and use your phone’s media volume to adjust the sound. Tap **Disconnect** when you’re done.
