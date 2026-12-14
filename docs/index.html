@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111918">
+  <meta name="description" content="Use your Android phone as a speaker for your Windows PC. Stream uncompressed audio over Wi-Fi and adjust the playback buffer as you listen.">
+  <title>Pocket Speaker · Your phone, your PC speaker</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="preview.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#content">Skip to content</a>
+  <header class="shell masthead">
+    <a class="wordmark" href="./" aria-label="Pocket Speaker home">
+      <span class="logomark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+      Pocket Speaker
+    </a>
+    <nav aria-label="Main navigation">
+      <a href="#setup">Setup</a>
+      <a href="#story">Story</a>
+      <a href="https://github.com/rakuwon72/PocketSpeaker">GitHub <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+
+  <main class="shell" id="content">
+    <section class="hero" aria-labelledby="headline">
+      <div class="hero-copy">
+        <p class="eyebrow">Windows <span aria-hidden="true">→</span><span class="sr-only">to</span> Android</p>
+        <h1 id="headline">Your phone is<br class="desktop-break"> a <em>PC speaker.</em></h1>
+        <p class="lede">Send your laptop’s audio to your Android phone over Wi-Fi. Tune the playback buffer for a quicker response or fewer dropouts.</p>
+        <div class="downloads" id="downloads">
+          <a class="button primary" href="https://github.com/rakuwon72/PocketSpeaker/releases/download/v0.3/PocketSpeaker.exe">Download Windows <span aria-hidden="true">↓</span></a>
+          <a class="button secondary" href="https://github.com/rakuwon72/PocketSpeaker/releases/download/v0.3/PocketSpeaker.apk">Download Android <span aria-hidden="true">↓</span></a>
+        </div>
+        <p class="compatibility"><a href="https://github.com/rakuwon72/PocketSpeaker/releases/tag/v0.3">Release v0.3</a><span aria-hidden="true">·</span> Windows 10+ <span aria-hidden="true">·</span> Android 8+</p>
+      </div>
+
+      <section class="preview" aria-labelledby="preview-title">
+        <div class="preview-top">
+          <h2 id="preview-title">Buffer preview</h2>
+          <span>Local Wi-Fi</span>
+        </div>
+        <div class="device-flow" aria-hidden="true">
+          <div class="laptop">
+            <div class="monitor">
+              <div class="monitor-bar"><i></i><i></i><i></i></div>
+              <div class="wave"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+              <div class="device-label">WINDOWS AUDIO</div>
+            </div>
+            <div class="laptop-base"></div>
+          </div>
+          <div class="signal"><i></i><i></i><i></i></div>
+          <div class="phone">
+            <div class="phone-camera"></div>
+            <div class="phone-meter"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <div class="device-label">PHONE SPEAKER</div>
+          </div>
+        </div>
+        <div class="buffer-control">
+          <div class="buffer-label">
+            <label for="buffer">Playback buffer</label>
+            <output id="buffer-value" for="buffer">300 ms</output>
+          </div>
+          <input id="buffer" type="range" min="50" max="600" step="25" value="300" aria-describedby="buffer-hint" aria-valuetext="300 milliseconds">
+          <div class="range-ends" aria-hidden="true"><span>50 ms · Faster</span><span>600 ms · Smoother</span></div>
+          <p id="buffer-hint">300 ms is the app’s default for everyday listening.</p>
+        </div>
+      </section>
+    </section>
+
+    <section class="details" aria-label="Audio and streaming details">
+      <div><strong>48 kHz</strong><span>Uncompressed stereo PCM</span></div>
+      <div><strong>50–600 ms</strong><span>Adjustable playback buffer</span></div>
+      <div><strong>Local Wi-Fi</strong><span>Streams on your own network</span></div>
+    </section>
+
+    <section class="setup" id="setup" aria-labelledby="setup-title">
+      <div class="section-title">
+        <h2 id="setup-title">From laptop to phone.</h2>
+        <p>Put both devices on the same Wi-Fi network.</p>
+      </div>
+      <ol class="steps">
+        <li><h3>Start the Windows sender</h3><p>Open <code>PocketSpeaker.exe</code> and click <strong>Start sender</strong>. The app shows a pairing code.</p></li>
+        <li><h3>Install the Android app</h3><p>Open <code>PocketSpeaker.apk</code> on your phone. Enter the pairing code and tap <strong>Connect</strong>.</p></li>
+        <li><h3>Play audio and tune the buffer</h3><p>Play something on your PC. Lower the buffer if dialogue feels late, or raise it if the sound cuts out.</p></li>
+      </ol>
+      <p class="setup-note">If discovery fails, enter the IPv4 address shown in the Windows app.</p>
+    </section>
+
+    <section class="story" id="story" aria-labelledby="story-title">
+      <div class="section-title">
+        <p class="eyebrow">Why I built it</p>
+        <h2 id="story-title">It started with<br> movie night.</h2>
+      </div>
+      <div class="story-copy">
+        <p>My laptop speakers had blown, and the dialogue was hard to follow. I wanted to watch a movie with my family, but I didn’t have a Bluetooth speaker. My phone’s speaker worked fine. Could the laptop be the screen and the phone be the speaker?</p>
+        <p>I found AudioRelay, but the audio kept stuttering on my setup, and its Premium tier was paid. So I built Pocket Speaker to tune the trade-off myself. A larger buffer gives late audio more time to arrive. A smaller one helps keep the sound in sync with the screen.</p>
+        <a class="text-link" href="https://github.com/rakuwon72/PocketSpeaker#how-it-works">How Pocket Speaker works <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="shell footer">
+    <span>Pocket Speaker by <a href="https://github.com/rakuwon72">rakuwon72</a></span>
+    <nav aria-label="Footer navigation"><a href="https://github.com/rakuwon72/PocketSpeaker/releases">Releases</a><a href="https://github.com/rakuwon72/PocketSpeaker">Source code ↗</a></nav>
+  </footer>
+</body>
+</html>
